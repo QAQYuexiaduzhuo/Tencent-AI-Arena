@@ -1,0 +1,18 @@
+
+> yuanqi-king-glory-chat@1.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.16
+  - Local:        http://localhost:3001
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 7.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 8s (477 modules)
+ GET / 200 in 8150ms
+ GET / 200 in 8259ms
+ ✓ Compiled in 472ms (246 modules)
+ ✓ Compiled in 162ms (246 modules)
+ ✓ Compiled in 168ms (246 modules)
+ ✓ Compiled in 152ms (246 modules)
